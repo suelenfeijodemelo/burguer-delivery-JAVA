@@ -1,0 +1,6 @@
+# Java compilado
+bin/ *.class
+# Eclipse
+.metadata/
+# Logs
+*.log
